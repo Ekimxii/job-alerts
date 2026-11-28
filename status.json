@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-11-28T22:53:51Z",
+  "checked_at": "2026-11-28T23:03:55Z",
   "new_this_run": 0,
   "sources": {
     "Workday": {
       "ok": true,
-      "fetched": 1353,
+      "fetched": 1352,
       "matching": 82
     },
     "Greenhouse": {
@@ -18,8 +18,9 @@
       "matching": 0
     },
     "Lever": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+      "ok": true,
+      "fetched": 305,
+      "matching": 1
     },
     "IBM": {
       "ok": true,
