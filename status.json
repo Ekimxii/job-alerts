@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T22:43:54Z",
+  "checked_at": "2026-11-28T22:53:51Z",
   "new_this_run": 0,
   "sources": {
     "Workday": {
@@ -18,9 +18,8 @@
       "matching": 0
     },
     "Lever": {
-      "ok": true,
-      "fetched": 305,
-      "matching": 1
+      "ok": false,
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
     },
     "IBM": {
       "ok": true,
