@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T00:23:47Z",
+  "checked_at": "2026-11-29T00:34:21Z",
   "new_this_run": 0,
   "sources": {
     "Workday": {
@@ -23,9 +23,8 @@
       "matching": 1
     },
     "IBM": {
-      "ok": true,
-      "fetched": 77,
-      "matching": 22
+      "ok": false,
+      "error": "HTTPError: HTTP Error 502: Bad Gateway"
     },
     "Amazon": {
       "ok": true,
@@ -33,9 +32,8 @@
       "matching": 2
     },
     "Microsoft": {
-      "ok": true,
-      "fetched": 10,
-      "matching": 4
+      "ok": false,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "Netflix": {
       "ok": true,
