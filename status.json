@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T05:23:57Z",
+  "checked_at": "2026-11-29T05:34:20Z",
   "new_this_run": 0,
   "sources": {
     "Workday": {
@@ -24,7 +24,7 @@
     },
     "IBM": {
       "ok": true,
-      "fetched": 77,
+      "fetched": 78,
       "matching": 22
     },
     "Amazon": {
