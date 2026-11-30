@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-11-30T17:24:46Z",
-  "new_this_run": 0,
+  "checked_at": "2026-11-30T17:34:25Z",
+  "new_this_run": 1,
   "sources": {
     "Workday": {
       "ok": true,
@@ -24,7 +24,7 @@
     },
     "IBM": {
       "ok": true,
-      "fetched": 74,
+      "fetched": 77,
       "matching": 21
     },
     "Amazon": {
@@ -60,7 +60,7 @@
     "MITRE": {
       "ok": true,
       "fetched": 100,
-      "matching": 9
+      "matching": 10
     },
     "ASML": {
       "ok": true,
