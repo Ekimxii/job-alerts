@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-11-30T23:34:31Z",
-  "new_this_run": 0,
+  "checked_at": "2026-11-30T23:43:52Z",
+  "new_this_run": 1,
   "sources": {
     "Workday": {
       "ok": true,
       "fetched": 1324,
-      "matching": 81
+      "matching": 82
     },
     "Greenhouse": {
       "ok": true,
@@ -79,8 +79,8 @@
     },
     "Simplify list (Meta, quant, etc.)": {
       "ok": true,
-      "fetched": 527,
-      "matching": 209
+      "fetched": 533,
+      "matching": 212
     }
   }
 }
