@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T13:25:10Z",
+  "checked_at": "2026-12-01T13:34:34Z",
   "new_this_run": 0,
   "sources": {
     "Workday": {
@@ -9,7 +9,7 @@
     },
     "Greenhouse": {
       "ok": true,
-      "fetched": 6454,
+      "fetched": 6456,
       "matching": 13
     },
     "Ashby": {
@@ -18,8 +18,9 @@
       "matching": 0
     },
     "Lever": {
-      "ok": false,
-      "error": "TimeoutError: The read operation timed out"
+      "ok": true,
+      "fetched": 299,
+      "matching": 1
     },
     "IBM": {
       "ok": true,
@@ -32,8 +33,9 @@
       "matching": 2
     },
     "Microsoft": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "fetched": 10,
+      "matching": 1
     },
     "Netflix": {
       "ok": true,
@@ -77,8 +79,8 @@
     },
     "Simplify list (Meta, quant, etc.)": {
       "ok": true,
-      "fetched": 497,
-      "matching": 207
+      "fetched": 496,
+      "matching": 206
     }
   }
 }
