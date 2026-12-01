@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-01T08:14:09Z",
-  "new_this_run": 1,
+  "checked_at": "2026-12-01T08:24:08Z",
+  "new_this_run": 0,
   "sources": {
     "Workday": {
       "ok": true,
@@ -9,12 +9,12 @@
     },
     "Greenhouse": {
       "ok": true,
-      "fetched": 6452,
+      "fetched": 6455,
       "matching": 13
     },
     "Ashby": {
       "ok": true,
-      "fetched": 1247,
+      "fetched": 1245,
       "matching": 0
     },
     "Lever": {
