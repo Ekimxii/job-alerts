@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-01T11:24:16Z",
+  "checked_at": "2026-12-01T11:34:35Z",
   "new_this_run": 0,
   "sources": {
     "Workday": {
       "ok": true,
-      "fetched": 1279,
+      "fetched": 1281,
       "matching": 79
     },
     "Greenhouse": {
       "ok": true,
-      "fetched": 6455,
+      "fetched": 6454,
       "matching": 13
     },
     "Ashby": {
@@ -33,9 +33,8 @@
       "matching": 2
     },
     "Microsoft": {
-      "ok": true,
-      "fetched": 10,
-      "matching": 1
+      "ok": false,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "Netflix": {
       "ok": true,
@@ -79,8 +78,8 @@
     },
     "Simplify list (Meta, quant, etc.)": {
       "ok": true,
-      "fetched": 493,
-      "matching": 206
+      "fetched": 497,
+      "matching": 207
     }
   }
 }
