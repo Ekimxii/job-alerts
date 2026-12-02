@@ -1,25 +1,25 @@
 {
-  "checked_at": "2026-12-02T08:31:35Z",
+  "checked_at": "2026-12-02T11:43:58Z",
   "new_this_run": 0,
   "sources": {
     "Workday": {
       "ok": true,
-      "fetched": 1065,
-      "matching": 69
+      "fetched": 996,
+      "matching": 57
     },
     "Greenhouse": {
       "ok": true,
-      "fetched": 6451,
+      "fetched": 6450,
       "matching": 13
     },
     "Ashby": {
       "ok": true,
-      "fetched": 1245,
+      "fetched": 1250,
       "matching": 0
     },
     "Lever": {
       "ok": true,
-      "fetched": 303,
+      "fetched": 302,
       "matching": 1
     },
     "IBM": {
@@ -49,7 +49,7 @@
     },
     "Google": {
       "ok": true,
-      "fetched": 48,
+      "fetched": 49,
       "matching": 1
     },
     "MIT Lincoln Lab": {
