@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-07T18:45:52Z",
+  "checked_at": "2026-12-07T20:34:55Z",
   "new_this_run": 1,
   "sources": {
     "Workday": {
       "ok": true,
-      "fetched": 951,
-      "matching": 63
+      "fetched": 1177,
+      "matching": 71
     },
     "Greenhouse": {
       "ok": true,
-      "fetched": 6380,
+      "fetched": 6385,
       "matching": 15
     },
     "Ashby": {
       "ok": true,
-      "fetched": 1285,
+      "fetched": 1288,
       "matching": 0
     },
     "Lever": {
@@ -24,7 +24,7 @@
     },
     "IBM": {
       "ok": true,
-      "fetched": 76,
+      "fetched": 77,
       "matching": 17
     },
     "Amazon": {
@@ -38,8 +38,9 @@
       "matching": 4
     },
     "Netflix": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 429: TOO MANY REQUESTS"
+      "ok": true,
+      "fetched": 5,
+      "matching": 0
     },
     "Apple": {
       "ok": true,
@@ -53,7 +54,7 @@
     },
     "MIT Lincoln Lab": {
       "ok": true,
-      "fetched": 17,
+      "fetched": 18,
       "matching": 2
     },
     "MITRE": {
