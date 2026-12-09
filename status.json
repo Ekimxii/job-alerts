@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-09T09:50:23Z",
+  "checked_at": "2026-12-09T10:51:18Z",
   "new_this_run": 0,
   "sources": {
     "Workday": {
       "ok": true,
-      "fetched": 954,
-      "matching": 63
+      "fetched": 999,
+      "matching": 47
     },
     "Greenhouse": {
       "ok": true,
-      "fetched": 6360,
+      "fetched": 6368,
       "matching": 15
     },
     "Ashby": {
@@ -79,8 +79,8 @@
     },
     "Simplify list (Meta, quant, etc.)": {
       "ok": true,
-      "fetched": 472,
-      "matching": 202
+      "fetched": 469,
+      "matching": 201
     }
   }
 }
