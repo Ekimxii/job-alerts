@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-10T07:59:36Z",
+  "checked_at": "2026-12-10T09:12:25Z",
   "new_this_run": 0,
   "sources": {
     "Workday": {
       "ok": true,
-      "fetched": 829,
-      "matching": 37
+      "fetched": 920,
+      "matching": 43
     },
     "Greenhouse": {
       "ok": true,
-      "fetched": 6380,
+      "fetched": 6381,
       "matching": 15
     },
     "Ashby": {
@@ -35,7 +35,7 @@
     "Microsoft": {
       "ok": true,
       "fetched": 10,
-      "matching": 2
+      "matching": 3
     },
     "Netflix": {
       "ok": true,
@@ -54,8 +54,8 @@
     },
     "MIT Lincoln Lab": {
       "ok": true,
-      "fetched": 18,
-      "matching": 2
+      "fetched": 19,
+      "matching": 3
     },
     "MITRE": {
       "ok": true,
