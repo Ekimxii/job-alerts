@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-11T20:48:12Z",
-  "new_this_run": 0,
+  "checked_at": "2026-12-11T22:56:46Z",
+  "new_this_run": 1,
   "sources": {
     "Workday": {
       "ok": true,
-      "fetched": 1181,
-      "matching": 66
+      "fetched": 1110,
+      "matching": 67
     },
     "Greenhouse": {
       "ok": true,
@@ -14,7 +14,7 @@
     },
     "Ashby": {
       "ok": true,
-      "fetched": 1316,
+      "fetched": 1318,
       "matching": 0
     },
     "Lever": {
@@ -64,8 +64,8 @@
     },
     "ASML": {
       "ok": true,
-      "fetched": 4,
-      "matching": 4
+      "fetched": 5,
+      "matching": 5
     },
     "Honda": {
       "ok": true,
