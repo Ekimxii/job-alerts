@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-14T20:39:36Z",
-  "new_this_run": 0,
+  "checked_at": "2026-12-14T22:24:36Z",
+  "new_this_run": 2,
   "sources": {
     "Workday": {
       "ok": true,
-      "fetched": 922,
-      "matching": 52
+      "fetched": 1061,
+      "matching": 61
     },
     "Greenhouse": {
       "ok": true,
-      "fetched": 6345,
+      "fetched": 6347,
       "matching": 15
     },
     "Ashby": {
       "ok": true,
-      "fetched": 1305,
+      "fetched": 1306,
       "matching": 0
     },
     "Lever": {
@@ -35,7 +35,7 @@
     "Microsoft": {
       "ok": true,
       "fetched": 10,
-      "matching": 4
+      "matching": 5
     },
     "Netflix": {
       "ok": true,
@@ -79,8 +79,8 @@
     },
     "Simplify list (Meta, quant, etc.)": {
       "ok": true,
-      "fetched": 465,
-      "matching": 196
+      "fetched": 458,
+      "matching": 194
     }
   }
 }
