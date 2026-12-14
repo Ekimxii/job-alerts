@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-13T23:52:42Z",
+  "checked_at": "2026-12-14T02:08:17Z",
   "new_this_run": 0,
   "sources": {
     "Workday": {
       "ok": true,
-      "fetched": 784,
-      "matching": 33
+      "fetched": 830,
+      "matching": 44
     },
     "Greenhouse": {
       "ok": true,
-      "fetched": 6382,
+      "fetched": 6375,
       "matching": 15
     },
     "Ashby": {
       "ok": true,
-      "fetched": 1315,
+      "fetched": 1313,
       "matching": 0
     },
     "Lever": {
@@ -63,8 +63,9 @@
       "matching": 9
     },
     "ASML": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 404: Not Found"
+      "ok": true,
+      "fetched": 0,
+      "matching": 0
     },
     "Honda": {
       "ok": true,
