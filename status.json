@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-15T18:47:42Z",
-  "new_this_run": 1,
+  "checked_at": "2026-12-15T19:25:23Z",
+  "new_this_run": 0,
   "sources": {
     "Workday": {
       "ok": true,
-      "fetched": 1016,
-      "matching": 56
+      "fetched": 1082,
+      "matching": 70
     },
     "Greenhouse": {
       "ok": true,
-      "fetched": 6325,
+      "fetched": 6314,
       "matching": 15
     },
     "Ashby": {
@@ -43,8 +43,9 @@
       "matching": 0
     },
     "Apple": {
-      "ok": false,
-      "error": "TimeoutError: The read operation timed out"
+      "ok": true,
+      "fetched": 60,
+      "matching": 0
     },
     "Google": {
       "ok": true,
@@ -78,8 +79,8 @@
     },
     "Simplify list (Meta, quant, etc.)": {
       "ok": true,
-      "fetched": 462,
-      "matching": 194
+      "fetched": 460,
+      "matching": 193
     }
   }
 }
