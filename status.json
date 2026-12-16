@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-16T01:41:03Z",
+  "checked_at": "2026-12-16T02:56:30Z",
   "new_this_run": 0,
   "sources": {
     "Workday": {
       "ok": true,
-      "fetched": 892,
-      "matching": 45
+      "fetched": 1164,
+      "matching": 73
     },
     "Greenhouse": {
       "ok": true,
-      "fetched": 6310,
+      "fetched": 6314,
       "matching": 15
     },
     "Ashby": {
@@ -19,12 +19,12 @@
     },
     "Lever": {
       "ok": true,
-      "fetched": 312,
+      "fetched": 311,
       "matching": 1
     },
     "IBM": {
       "ok": true,
-      "fetched": 76,
+      "fetched": 75,
       "matching": 15
     },
     "Amazon": {
