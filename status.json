@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-19T20:03:09Z",
+  "checked_at": "2026-12-19T22:03:49Z",
   "new_this_run": 0,
   "sources": {
     "Workday": {
       "ok": true,
-      "fetched": 1043,
-      "matching": 70
+      "fetched": 960,
+      "matching": 76
     },
     "Greenhouse": {
       "ok": true,
@@ -33,9 +33,8 @@
       "matching": 2
     },
     "Microsoft": {
-      "ok": true,
-      "fetched": 10,
-      "matching": 1
+      "ok": false,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "Netflix": {
       "ok": true,
