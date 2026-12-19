@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-19T18:33:48Z",
+  "checked_at": "2026-12-19T19:33:59Z",
   "new_this_run": 0,
   "sources": {
     "Workday": {
       "ok": true,
-      "fetched": 833,
-      "matching": 58
+      "fetched": 1041,
+      "matching": 76
     },
     "Greenhouse": {
       "ok": true,
-      "fetched": 6279,
+      "fetched": 6278,
       "matching": 14
     },
     "Ashby": {
       "ok": true,
-      "fetched": 1311,
+      "fetched": 1310,
       "matching": 0
     },
     "Lever": {
