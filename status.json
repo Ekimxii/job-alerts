@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-22T05:43:35Z",
+  "checked_at": "2026-12-22T07:15:53Z",
   "new_this_run": 0,
   "sources": {
     "Workday": {
       "ok": true,
-      "fetched": 1027,
-      "matching": 75
+      "fetched": 953,
+      "matching": 58
     },
     "Greenhouse": {
       "ok": true,
-      "fetched": 6245,
+      "fetched": 6243,
       "matching": 12
     },
     "Ashby": {
       "ok": true,
-      "fetched": 1291,
+      "fetched": 1290,
       "matching": 0
     },
     "Lever": {
@@ -55,7 +55,7 @@
     "MIT Lincoln Lab": {
       "ok": true,
       "fetched": 19,
-      "matching": 3
+      "matching": 4
     },
     "MITRE": {
       "ok": true,
@@ -70,7 +70,7 @@
     "Honda": {
       "ok": true,
       "fetched": 100,
-      "matching": 0
+      "matching": 1
     },
     "Hyundai": {
       "ok": true,
