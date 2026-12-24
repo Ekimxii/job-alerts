@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-24T07:22:11Z",
+  "checked_at": "2026-12-24T08:38:08Z",
   "new_this_run": 0,
   "sources": {
     "Workday": {
       "ok": true,
-      "fetched": 1021,
-      "matching": 73
+      "fetched": 1006,
+      "matching": 63
     },
     "Greenhouse": {
       "ok": true,
@@ -54,7 +54,7 @@
     },
     "MIT Lincoln Lab": {
       "ok": true,
-      "fetched": 19,
+      "fetched": 20,
       "matching": 3
     },
     "MITRE": {
@@ -70,7 +70,7 @@
     "Honda": {
       "ok": true,
       "fetched": 100,
-      "matching": 1
+      "matching": 0
     },
     "Hyundai": {
       "ok": true,
