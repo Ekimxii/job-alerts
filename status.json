@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-23T23:15:24Z",
+  "checked_at": "2026-12-24T00:43:31Z",
   "new_this_run": 0,
   "sources": {
     "Workday": {
       "ok": true,
-      "fetched": 1073,
-      "matching": 67
+      "fetched": 1026,
+      "matching": 68
     },
     "Greenhouse": {
       "ok": true,
-      "fetched": 6194,
+      "fetched": 6195,
       "matching": 12
     },
     "Ashby": {
@@ -24,8 +24,8 @@
     },
     "IBM": {
       "ok": true,
-      "fetched": 48,
-      "matching": 12
+      "fetched": 47,
+      "matching": 11
     },
     "Amazon": {
       "ok": true,
@@ -33,9 +33,8 @@
       "matching": 2
     },
     "Microsoft": {
-      "ok": true,
-      "fetched": 10,
-      "matching": 3
+      "ok": false,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "Netflix": {
       "ok": true,
@@ -70,7 +69,7 @@
     "Honda": {
       "ok": true,
       "fetched": 100,
-      "matching": 1
+      "matching": 0
     },
     "Hyundai": {
       "ok": true,
