@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-26T07:05:19Z",
+  "checked_at": "2026-12-26T07:28:19Z",
   "new_this_run": 0,
   "sources": {
     "Workday": {
       "ok": true,
-      "fetched": 1101,
-      "matching": 76
+      "fetched": 120,
+      "matching": 6
     },
     "Greenhouse": {
       "ok": true,
