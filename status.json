@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-26T00:31:57Z",
+  "checked_at": "2026-12-26T04:34:24Z",
   "new_this_run": 0,
   "sources": {
     "Workday": {
       "ok": true,
-      "fetched": 985,
-      "matching": 59
+      "fetched": 1080,
+      "matching": 72
     },
     "Greenhouse": {
       "ok": true,
-      "fetched": 6175,
+      "fetched": 6174,
       "matching": 12
     },
     "Ashby": {
       "ok": true,
-      "fetched": 1277,
+      "fetched": 1276,
       "matching": 0
     },
     "Lever": {
@@ -70,7 +70,7 @@
     "Honda": {
       "ok": true,
       "fetched": 100,
-      "matching": 0
+      "matching": 1
     },
     "Hyundai": {
       "ok": true,
@@ -78,9 +78,8 @@
       "matching": 0
     },
     "Simplify list (Meta, quant, etc.)": {
-      "ok": true,
-      "fetched": 480,
-      "matching": 197
+      "ok": false,
+      "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
     }
   }
 }
