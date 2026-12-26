@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-26T04:43:10Z",
+  "checked_at": "2026-12-26T05:38:16Z",
   "new_this_run": 0,
   "sources": {
     "Workday": {
       "ok": true,
-      "fetched": 1076,
-      "matching": 70
+      "fetched": 1020,
+      "matching": 65
     },
     "Greenhouse": {
       "ok": true,
@@ -78,8 +78,9 @@
       "matching": 0
     },
     "Simplify list (Meta, quant, etc.)": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "fetched": 480,
+      "matching": 197
     }
   }
 }
