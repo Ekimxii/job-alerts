@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-28T13:24:22Z",
+  "checked_at": "2026-12-28T15:40:27Z",
   "new_this_run": 0,
   "sources": {
     "Workday": {
       "ok": true,
-      "fetched": 873,
-      "matching": 36
+      "fetched": 968,
+      "matching": 67
     },
     "Greenhouse": {
       "ok": true,
-      "fetched": 6178,
-      "matching": 12
+      "fetched": 6168,
+      "matching": 11
     },
     "Ashby": {
       "ok": true,
@@ -24,8 +24,8 @@
     },
     "IBM": {
       "ok": true,
-      "fetched": 48,
-      "matching": 11
+      "fetched": 50,
+      "matching": 12
     },
     "Amazon": {
       "ok": true,
@@ -70,7 +70,7 @@
     "Honda": {
       "ok": true,
       "fetched": 100,
-      "matching": 0
+      "matching": 1
     },
     "Hyundai": {
       "ok": true,
