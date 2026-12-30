@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-30T00:35:45Z",
+  "checked_at": "2026-12-30T01:20:47Z",
   "new_this_run": 0,
   "sources": {
     "Workday": {
       "ok": true,
-      "fetched": 1031,
-      "matching": 66
+      "fetched": 762,
+      "matching": 45
     },
     "Greenhouse": {
       "ok": true,
-      "fetched": 6105,
+      "fetched": 6108,
       "matching": 11
     },
     "Ashby": {
@@ -70,7 +70,7 @@
     "Honda": {
       "ok": true,
       "fetched": 100,
-      "matching": 1
+      "matching": 0
     },
     "Hyundai": {
       "ok": true,
